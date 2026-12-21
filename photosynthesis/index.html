@@ -123,7 +123,6 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:0 16px 40px}
    </ul>
    <div class="start">
     <input id="nm" placeholder="Аты-жөнің (міндетті)" autocomplete="name" aria-label="Аты-жөнің">
-    <select id="cls" aria-label="Сыныбың"><option value="">Сыныбың…</option><option>Қасым Хан</option><option>Абылай Хан</option></select>
     <button class="btn" id="go">Бастау ▶</button>
    </div>
   </div>
@@ -301,10 +300,9 @@ addEventListener('pageshow',e=>{if(e.persisted){unloading=false;if(R&&R.dq)showR
 
 // ---- Іске қосу ----
 $('go').onclick=()=>{const n=$('nm').value.trim();if(n.length<2){$('nm').classList.remove('err');void $('nm').offsetWidth;$('nm').classList.add('err');$('nm').focus();return}
- const c=$('cls').value;if(!c){$('cls').classList.remove('err');void $('cls').offsetWidth;$('cls').classList.add('err');$('cls').focus();return}
- try{localStorage.setItem('qa-name',n);localStorage.setItem('qa-cls',c)}catch(e){}newRun(n+' ('+c+')');showQuiz()};
+ try{localStorage.setItem('qa-name',n)}catch(e){}newRun(n);showQuiz()};
 $('nm').addEventListener('keydown',e=>{if(e.key==='Enter')$('go').click()});
-try{$('nm').value=localStorage.getItem('qa-name')||'';$('cls').value=localStorage.getItem('qa-cls')||''}catch(e){}
+try{$('nm').value=localStorage.getItem('qa-name')||''}catch(e){}
 R=loadRun();
 if(R&&R.order&&R.order.length===Q.length){
  if(R.done){showResult();if(!R.sent)sendResult()}
