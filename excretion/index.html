@@ -104,6 +104,19 @@ main{max-width:820px;margin:auto;padding:24px 16px 80px}
 .mic{font-size:44px;color:var(--coral)}
 footer{text-align:center;color:var(--mut);font-size:14px;padding:0 16px 40px}
 @media(max-width:600px){.hwrap{grid-template-columns:1fr}.art{max-width:360px;margin:auto}.qt{font-size:17px}}
+
+/* ===== ТЕМА / THEME ===== */
+:root{--bg:light-dark(hsl(272 45% 96%),hsl(272 35% 8%));--card:light-dark(#ffffff,hsl(272 30% 12%));--ink:light-dark(hsl(272 50% 11%),hsl(272 40% 93%));--soft:light-dark(hsl(272 55% 91%),hsl(272 35% 18%));
+--mut:light-dark(hsl(272 15% 35%),hsl(272 18% 72%));--leaf:light-dark(hsl(272 70% 32%),hsl(272 60% 64%));--deep:hsl(272 70% 16%);--line:light-dark(hsl(272 35% 87%),hsl(272 25% 22%))}
+body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='%235d248f' stroke='%235d248f' stroke-width='0' fill-opacity='0.07' stroke-opacity='0.07'%3E%3Cg transform='translate%2828 30%29 rotate%28-15%29 scale%281%29'%3E%3Cpath d='M-6-14C6-16 14-6 12 4C10 14-2 18-8 12C-4 8-4 0-8-4C-12-8-12-13-6-14Z'/%3E%3C/g%3E%3Cg transform='translate%2898 44%29 rotate%2820%29 scale%281%29'%3E%3Cpath d='M0-16C7-5 11 1 11 7a11 11 0 0 1-22 0c0-6 4-12 11-23Z'/%3E%3C/g%3E%3Cg transform='translate%2860 104%29 rotate%280%29 scale%281%29'%3E%3Cpath d='M-6-14C6-16 14-6 12 4C10 14-2 18-8 12C-4 8-4 0-8-4C-12-8-12-13-6-14Z'/%3E%3C/g%3E%3Cg transform='translate%28124 120%29 rotate%2835%29 scale%280.8%29'%3E%3Cpath d='M-6-14C6-16 14-6 12 4C10 14-2 18-8 12C-4 8-4 0-8-4C-12-8-12-13-6-14Z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");background-attachment:fixed}
+.hero{background:radial-gradient(circle at 80% 20%,hsl(272 60% 48%) 0,transparent 55%),linear-gradient(160deg,hsl(272 75% 12%),hsl(272 65% 22%) 60%,hsl(272 60% 32%))}
+.hero::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='%23ffffff' stroke='%23ffffff' stroke-width='0' fill-opacity='0.09' stroke-opacity='0.09'%3E%3Cg transform='translate%2828 30%29 rotate%28-15%29 scale%281%29'%3E%3Cpath d='M-6-14C6-16 14-6 12 4C10 14-2 18-8 12C-4 8-4 0-8-4C-12-8-12-13-6-14Z'/%3E%3C/g%3E%3Cg transform='translate%2898 44%29 rotate%2820%29 scale%281%29'%3E%3Cpath d='M0-16C7-5 11 1 11 7a11 11 0 0 1-22 0c0-6 4-12 11-23Z'/%3E%3C/g%3E%3Cg transform='translate%2860 104%29 rotate%280%29 scale%281%29'%3E%3Cpath d='M-6-14C6-16 14-6 12 4C10 14-2 18-8 12C-4 8-4 0-8-4C-12-8-12-13-6-14Z'/%3E%3C/g%3E%3Cg transform='translate%28124 120%29 rotate%2835%29 scale%280.8%29'%3E%3Cpath d='M-6-14C6-16 14-6 12 4C10 14-2 18-8 12C-4 8-4 0-8-4C-12-8-12-13-6-14Z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");pointer-events:none}
+.hwrap{position:relative;z-index:1}
+.hero p{color:hsl(272 60% 88%)}
+.start input::placeholder{color:hsl(272 50% 80%)}
+.thf{animation:thf 5s ease-in-out infinite}.thb{animation:thb 2.4s ease-in-out infinite}
+@keyframes thf{50%{transform:translateY(-12px)}}@keyframes thb{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+@media(prefers-reduced-motion:reduce){.thf,.thb{animation:none}}
 </style>
 </head>
 <body>
@@ -126,12 +139,14 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:0 16px 40px}
    </div>
   </div>
   <svg class="art" viewBox="0 0 420 300" aria-hidden="true">
-   <path d="M210 290V150" stroke="#4fd1ae" stroke-width="10" stroke-linecap="round"/>
-   <g class="beat" style="transform-origin:210px 150px"><path d="M210 150C150 140 110 90 120 30C180 40 215 90 210 150Z" fill="#4cc46e"/><path d="M210 150C270 140 310 90 300 30C240 40 205 90 210 150Z" fill="#2bb58f"/><path d="M210 150L140 50M210 150L280 50" stroke="#0b5c4a" stroke-width="4" stroke-linecap="round" opacity=".6"/></g>
-   <g class="cell"><path d="M100 170q8 14 0 22q-8-8 0-22z" fill="#ffc93c"/></g>
-   <g class="cell" style="animation-delay:1.4s"><path d="M320 160q8 14 0 22q-8-8 0-22z" fill="#bff3e2"/></g>
-   <g class="cell" style="animation-delay:2.6s"><circle cx="350" cy="240" r="8" fill="#ffc93c" opacity=".9"/></g>
-  </svg></div>
+<g class="thb" style="transform-origin:150px 120px"><path d="M150 50C200 44 222 90 214 130C206 172 160 190 134 166C150 146 150 112 134 96C116 80 116 54 150 50Z" fill="#c792ff"/><path d="M178 92q-12 30 0 60" stroke="#7b3fc4" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+<g class="thb" style="transform-origin:270px 120px;animation-delay:.3s"><path d="M270 50C220 44 198 90 206 130C214 172 260 190 286 166C270 146 270 112 286 96C304 80 304 54 270 50Z" fill="#b57cff"/><path d="M242 92q12 30 0 60" stroke="#7b3fc4" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+<path d="M180 150Q190 200 200 222M240 150Q230 200 220 222" stroke="#e5ccff" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M175 222H245Q262 222 258 244Q250 272 210 272Q170 272 162 244Q158 222 175 222Z" fill="#e5ccff" opacity=".9"/>
+<g class="thf"><path d="M60 90C68 104 72 110 72 117a12 12 0 0 1-24 0c0-7 4-13 12-27Z" fill="#9fd8ff"/></g>
+<g class="thf" style="animation-delay:1.4s"><path d="M360 150C368 164 372 170 372 177a12 12 0 0 1-24 0c0-7 4-13 12-27Z" fill="#9fd8ff" opacity=".8"/></g>
+<g class="thf" style="animation-delay:2.2s"><circle cx="350" cy="70" r="8" fill="#ffc93c"/></g>
+</svg></div>
 </header>
 <div class="bar" id="bar" hidden><div class="barin"><div class="track"><div class="fill" id="fill"></div></div><span class="cnt" id="cnt"></span><span class="lv" id="lv" hidden></span></div></div>
 <main id="main">
@@ -140,7 +155,7 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:0 16px 40px}
  <section id="review" hidden></section>
 </main>
 <div class="modal" id="modal" role="alertdialog" aria-modal="true" aria-labelledby="mt"><div class="mbox"><div class="mic">⚠</div><h2 id="mt"></h2><p id="mp"></p><button class="btn" id="mok">Түсіндім, жалғастыру</button></div></div>
-<footer>Әр дұрыс жауап — жаңа ашылым 🌿</footer>
+<footer>Әр дұрыс жауап — жаңа ашылым 💧</footer>
 <script>
 {
 const Q=[
