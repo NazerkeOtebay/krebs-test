@@ -107,6 +107,19 @@ main{max-width:820px;margin:auto;padding:24px 16px 80px}
 footer{text-align:center;color:var(--mut);font-size:14px;padding:0 16px 40px}
 @media(max-width:600px){.hwrap{grid-template-columns:1fr}.art{max-width:380px;margin:auto}.sec{grid-template-columns:1fr;text-align:left}.sec svg{width:56px;height:56px}.mrow{grid-template-columns:1fr}}
 .start input.err{border-color:#ffc93c!important;animation:shake .4s}@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+
+/* ===== ТЕМА / THEME ===== */
+:root{--bg:light-dark(hsl(158 45% 96%),hsl(158 35% 8%));--card:light-dark(#ffffff,hsl(158 30% 12%));--ink:light-dark(hsl(158 50% 11%),hsl(158 40% 93%));--soft:light-dark(hsl(158 55% 91%),hsl(158 35% 18%));
+--mut:light-dark(hsl(158 15% 35%),hsl(158 18% 72%));--leaf:light-dark(hsl(158 70% 32%),hsl(158 60% 64%));--deep:hsl(158 70% 16%);--line:light-dark(hsl(158 35% 87%),hsl(158 25% 22%))}
+body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='%23248f68' stroke='%23248f68' stroke-width='0' fill-opacity='0.07' stroke-opacity='0.07'%3E%3Cg transform='translate%2828 30%29 rotate%28-15%29 scale%281%29'%3E%3Cellipse rx='16' ry='9'/%3E%3Cg fill='none' stroke-width='2' opacity='.55'%3E%3Cpath d='M-9-4v8M-3-5v10M3-5v10M9-4v8'/%3E%3C/g%3E%3C/g%3E%3Cg transform='translate%2898 44%29 rotate%2820%29 scale%281%29'%3E%3Cpath d='M-12 12Q-14-12 12-12Q14 12-12 12Z'/%3E%3Cpath d='M-12 12L10-10' fill='none' stroke-width='1.6' opacity='.6'/%3E%3C/g%3E%3Cg transform='translate%2860 104%29 rotate%280%29 scale%281%29'%3E%3Ccircle r='7'/%3E%3Cg stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M0-12v-5M0 12v5M-12 0h-5M12 0h5M-9-9l-3-3M9 9l3 3M-9 9l-3 3M9-9l3-3'/%3E%3C/g%3E%3C/g%3E%3Cg transform='translate%28124 120%29 rotate%2835%29 scale%280.8%29'%3E%3Cellipse rx='16' ry='9'/%3E%3Cg fill='none' stroke-width='2' opacity='.55'%3E%3Cpath d='M-9-4v8M-3-5v10M3-5v10M9-4v8'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3C/svg%3E");background-attachment:fixed}
+.hero{background:radial-gradient(circle at 80% 20%,hsl(158 60% 48%) 0,transparent 55%),linear-gradient(160deg,hsl(158 75% 12%),hsl(158 65% 22%) 60%,hsl(158 60% 32%))}
+.hero::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='%23ffffff' stroke='%23ffffff' stroke-width='0' fill-opacity='0.09' stroke-opacity='0.09'%3E%3Cg transform='translate%2828 30%29 rotate%28-15%29 scale%281%29'%3E%3Cellipse rx='16' ry='9'/%3E%3Cg fill='none' stroke-width='2' opacity='.55'%3E%3Cpath d='M-9-4v8M-3-5v10M3-5v10M9-4v8'/%3E%3C/g%3E%3C/g%3E%3Cg transform='translate%2898 44%29 rotate%2820%29 scale%281%29'%3E%3Cpath d='M-12 12Q-14-12 12-12Q14 12-12 12Z'/%3E%3Cpath d='M-12 12L10-10' fill='none' stroke-width='1.6' opacity='.6'/%3E%3C/g%3E%3Cg transform='translate%2860 104%29 rotate%280%29 scale%281%29'%3E%3Ccircle r='7'/%3E%3Cg stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M0-12v-5M0 12v5M-12 0h-5M12 0h5M-9-9l-3-3M9 9l3 3M-9 9l-3 3M9-9l3-3'/%3E%3C/g%3E%3C/g%3E%3Cg transform='translate%28124 120%29 rotate%2835%29 scale%280.8%29'%3E%3Cellipse rx='16' ry='9'/%3E%3Cg fill='none' stroke-width='2' opacity='.55'%3E%3Cpath d='M-9-4v8M-3-5v10M3-5v10M9-4v8'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3C/svg%3E");pointer-events:none}
+.hwrap{position:relative;z-index:1}
+.hero p{color:hsl(158 60% 88%)}
+.start input::placeholder{color:hsl(158 50% 80%)}
+.thf{animation:thf 5s ease-in-out infinite}.thb{animation:thb 2.4s ease-in-out infinite}
+@keyframes thf{50%{transform:translateY(-12px)}}@keyframes thb{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+@media(prefers-reduced-motion:reduce){.thf,.thb{animation:none}}
 </style>
 </head>
 <body>
@@ -123,27 +136,13 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:0 16px 40px}
    </div>
   </div>
   <svg class="art" viewBox="0 0 420 300" aria-hidden="true">
-   <defs>
-    <radialGradient id="sg"><stop offset="0" stop-color="#fff3b0"/><stop offset=".6" stop-color="#ffc93c"/><stop offset="1" stop-color="#ff9f1c"/></radialGradient>
-    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fe07a"/><stop offset=".55" stop-color="#3fae4f"/><stop offset="1" stop-color="#1d6b2e"/></linearGradient>
-    <linearGradient id="lg2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fd36a"/><stop offset="1" stop-color="#17602a"/></linearGradient>
-   </defs>
-   <g class="sunr"><g fill="#ffd95a" opacity=".55">
-    <path d="M330 0l6 40h-12zM330 160l6-40h-12zM250 80l40 6v-12zM410 80l-40 6v-12zM273 23l32 25-8 8zM387 137l-32-25-8 8zM273 137l25-32 8 8zM387 23l-25 32 8 8z"/></g></g>
-   <circle cx="330" cy="80" r="40" fill="url(#sg)"/>
-   <g stroke="#ffe27a" stroke-width="3" stroke-dasharray="4 10" opacity=".8"><path d="M300 110L200 190"/><path d="M315 120L235 210"/><path d="M285 100L170 170"/></g>
-   <path d="M40 300C40 210 110 140 230 150C230 240 160 300 40 300Z" fill="url(#lg)"/>
-   <path d="M40 300C110 250 160 205 230 150" stroke="#e9ffd9" stroke-width="4" fill="none" opacity=".8"/>
-   <g stroke="#e9ffd9" stroke-width="2" fill="none" opacity=".55"><path d="M90 262c-5-25 0-45 10-60M120 238c0-25 10-45 25-58M150 214c5-18 15-32 30-40M88 262c25 0 45-4 62-14M120 238c25 2 45-2 62-12"/></g>
-   <path d="M150 300C160 250 210 215 290 225C280 280 230 300 150 300Z" fill="url(#lg2)"/>
-   <path d="M150 300C200 265 240 240 290 225" stroke="#d9ffc9" stroke-width="3" fill="none" opacity=".7"/>
-   <g font-family="Rubik,sans-serif" font-weight="700" font-size="14">
-    <g class="bub"><circle cx="70" cy="170" r="20" fill="rgba(255,255,255,.14)" stroke="#bff0c0"/><text x="70" y="175" text-anchor="middle" fill="#e9ffe0">O₂</text></g>
-    <g class="bub" style="animation-delay:2s"><circle cx="40" cy="120" r="16" fill="rgba(255,255,255,.14)" stroke="#bff0c0"/><text x="40" y="125" text-anchor="middle" fill="#e9ffe0" font-size="12">O₂</text></g>
-    <g class="bub" style="animation-delay:4s"><circle cx="110" cy="130" r="22" fill="rgba(255,255,255,.14)" stroke="#bff0c0"/><text x="110" y="135" text-anchor="middle" fill="#e9ffe0" font-size="12">H₂O</text></g>
-   </g>
-   <g font-family="Rubik,sans-serif" font-weight="700"><circle cx="370" cy="200" r="24" fill="rgba(0,0,0,.18)" stroke="#ffd95a"/><text x="370" y="205" text-anchor="middle" fill="#ffe9a6" font-size="14">CO₂</text></g>
-  </svg>
+<g class="thb" style="transform-origin:340px 60px"><circle cx="340" cy="60" r="28" fill="#ffd34d"/><g stroke="#ffd34d" stroke-width="6" stroke-linecap="round"><path d="M340 16V6M340 104v10M296 60h-10M384 60h10M309 29l-7-7M371 91l7 7M309 91l-7 7M371 29l7-7"/></g></g>
+<ellipse cx="190" cy="170" rx="150" ry="82" fill="#8fe3a8"/><ellipse cx="190" cy="170" rx="134" ry="68" fill="#1f8a4c"/>
+<g fill="#b6f5c6"><rect x="90" y="140" width="34" height="60" rx="8"/><rect x="150" y="128" width="34" height="84" rx="8"/><rect x="210" y="134" width="34" height="72" rx="8"/><rect x="268" y="146" width="30" height="50" rx="8"/></g>
+<g stroke="#1f8a4c" stroke-width="3" opacity=".8"><path d="M90 152h34M90 164h34M90 176h34M90 188h34M150 142h34M150 156h34M150 170h34M150 184h34M150 198h34M210 148h34M210 162h34M210 176h34M210 190h34M268 160h30M268 172h30M268 184h30"/></g>
+<path d="M124 170h26M184 170h26M244 170h24" stroke="#b6f5c6" stroke-width="5"/>
+<g class="thf"><circle cx="50" cy="80" r="10" fill="#dff7ff" opacity=".8"/></g><g class="thf" style="animation-delay:1.6s"><circle cx="80" cy="50" r="6" fill="#dff7ff" opacity=".6"/></g>
+</svg>
  </div>
 </header>
 
@@ -155,7 +154,7 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:0 16px 40px}
  <div class="submit" id="sub"><button class="btn" id="send">Тапсыру ✓</button><p class="hint" id="left"></p></div>
 </main>
 <div class="modal" id="modal" role="alertdialog" aria-modal="true" aria-labelledby="mt"><div class="mbox"><div class="mic">⚠</div><h2 id="mt">Сен тесттен шығарылдың</h2><p id="mp">Тест кезінде беттен шықтың. Ереже бойынша бағаң 0 болып, мұғалімге бірден жіберілді.</p><button class="btn" id="mok">Қайта тапсыру ↻</button></div></div>
-<footer>Әр дұрыс жауап — жеңіске бір қадам. Жауаптар кілті мұғалімнің тексеруіне арналған.</footer>
+<footer>Әр дұрыс жауап — жаңа ашылым 🍃</footer>
 
 <script>
 {
